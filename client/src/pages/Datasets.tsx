@@ -1,5 +1,5 @@
-import { Layout } from "@/components/ui/Layout";
-import { useDatasets, useDeleteDataset } from "@/hooks/use-datasets";
+import { Layout } from "../components/ui/Layout";
+import { useDatasets, useDeleteDataset } from "../hooks/use-datasets";
 import { Link } from "wouter";
 import { format } from "date-fns";
 import { FileText, Trash2, ArrowRight, Plus } from "lucide-react";

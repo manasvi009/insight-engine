@@ -1,7 +1,7 @@
 import { useCallback } from "react";
 import { useDropzone } from "react-dropzone";
-import { Layout } from "@/components/ui/Layout";
-import { useUploadDataset } from "@/hooks/use-datasets";
+import { Layout } from "../components/ui/Layout";
+import { useUploadDataset } from "../hooks/use-datasets";
 import { UploadCloud, FileText, Loader2 } from "lucide-react";
 import { useLocation } from "wouter";
 

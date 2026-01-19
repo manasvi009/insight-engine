@@ -6,12 +6,12 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { useAuth } from "@/hooks/use-auth";
 import { Loader2 } from "lucide-react";
 
-import Landing from "@/pages/Landing";
-import Dashboard from "@/pages/Dashboard";
-import Datasets from "@/pages/Datasets";
-import Upload from "@/pages/Upload";
-import DatasetAnalysis from "@/pages/DatasetAnalysis";
-import NotFound from "@/pages/not-found";
+import Landing from "./pages/Landing";
+import Dashboard from "./pages/Dashboard";
+import Datasets from "./pages/Datasets";
+import Upload from "./pages/Upload";
+import DatasetAnalysis from "./pages/DatasetAnalysis";
+import NotFound from "./pages/not-found";
 
 function ProtectedRoute({ component: Component, ...rest }: { component: React.ComponentType<any>, path?: string }) {
   const { user, isLoading } = useAuth();

@@ -1,8 +1,8 @@
 import { useState, useRef, useEffect } from "react";
-import { Layout } from "@/components/ui/Layout";
+import { Layout } from "../components/ui/Layout";
 import { useRoute } from "wouter";
-import { useDataset, useAnalyzeDataset } from "@/hooks/use-datasets";
-import { useInsights } from "@/hooks/use-insights";
+import { useDataset, useAnalyzeDataset } from "../hooks/use-datasets";
+import { useInsights } from "../hooks/use-insights";
 import { 
   Send, 
   Sparkles, 
@@ -11,7 +11,7 @@ import {
   MessageSquare,
   Bot
 } from "lucide-react";
-import { InsightChart } from "@/components/charts/AnalysisCharts";
+import { InsightChart } from "../components/charts/AnalysisCharts";
 import { motion, AnimatePresence } from "framer-motion";
 import clsx from "clsx";
 

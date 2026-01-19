@@ -1,6 +1,6 @@
-import { Layout } from "@/components/ui/Layout";
-import { useDatasets } from "@/hooks/use-datasets";
-import { StatsCard } from "@/components/ui/StatsCard";
+import { Layout } from "../components/ui/Layout";
+import { useDatasets } from "../hooks/use-datasets";
+import { StatsCard } from "../components/ui/StatsCard";
 import { 
   FileText, 
   BarChart, 
